@@ -1,0 +1,20 @@
+finrak/
+├─ app/
+│  ├─ login/
+│  │  └─ page.tsx
+│  ├─ home/
+│  │  └─ page.tsx
+│  ├─ layout.tsx
+│  └─ page.tsx
+├─ components/
+│  ├─ Navbar.tsx
+│  ├─ MapView.tsx
+│  ├─ Sidebar.tsx
+│  ├─ MessageInput.tsx
+│  └─ UserMarker.tsx
+├─ public/
+│  └─ images/
+├─ styles/
+├─ data/
+│  └─ mockUsers.ts
+└─ utils/
